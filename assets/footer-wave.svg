@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="Footer Wave">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="50%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="900" height="100" rx="16" fill="#070B14"/>
+  <path d="M0,45 C180,90 360,5 540,50 C720,90 820,25 900,45 L900,100 L0,100 Z" fill="url(#waveGrad1)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,45 C180,90 360,5 540,50 C720,90 820,25 900,45 L900,100 L0,100 Z;
+              M0,55 C200,10 380,85 560,40 C740,5 840,70 900,50 L900,100 L0,100 Z;
+              M0,45 C180,90 360,5 540,50 C720,90 820,25 900,45 L900,100 L0,100 Z"/>
+  </path>
+  <path d="M0,62 C220,25 420,92 660,52 C780,32 850,65 900,58 L900,100 L0,100 Z" fill="url(#waveGrad2)" fill-opacity="0.85"/>
+  <text x="450" y="76" text-anchor="middle" font-family="Segoe UI, sans-serif" font-weight="700" font-size="13" fill="#E2E8F0">Yerelden küresele, fikirden çalışan ürüne  •  Muhammed Yasin Korkut</text>
+</svg>

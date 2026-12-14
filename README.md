@@ -1,132 +1,316 @@
 <div align="center">
 
-# Selam, ben Muhammed Yasin Korkut 👋
+<a href="https://korkutsoftware.com/">
+  <img src="./assets/hero-banner.svg" alt="Muhammed Yasin Korkut — Korkut Teknoloji, Yazılım ve Medya A.Ş." width="100%" />
+</a>
 
-### Yazılım Mühendisi & Teknoloji Girişimcisi | Kurucu @ Korkut Teknoloji, Yazılım ve Medya A.Ş.
+<br/><br/>
 
-[![Web Sitesi](https://img.shields.io/badge/Web_Sitesi-korkutsoftware.com-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://korkutsoftware.com/)
-[![Instagram](https://img.shields.io/badge/Instagram-@korkutsoftware-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/korkutsoftware/)
-[![GitHub](https://img.shields.io/badge/GitHub-@Yasin0234-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Yasin0234)
-[![42 École](https://img.shields.io/badge/42_École-Kocaeli-000000?style=for-the-badge&logo=42&logoColor=white)](#egitim-ve-yetkinlikler)
+[![Web Sitesi](https://img.shields.io/badge/🌐_Web-korkutsoftware.com-06B6D4?style=for-the-badge&labelColor=0F172A)](https://korkutsoftware.com/)
+[![Instagram](https://img.shields.io/badge/📸_Instagram-@korkutsoftware-EC4899?style=for-the-badge&labelColor=0F172A)](https://www.instagram.com/korkutsoftware/)
+[![GitHub](https://img.shields.io/badge/💻_GitHub-@Yasin0234-6366F1?style=for-the-badge&labelColor=0F172A)](https://github.com/Yasin0234)
+[![Canlı Portal](https://img.shields.io/badge/🚀_Taziye_Portalı-antikor--kahta--taziye-10B981?style=for-the-badge&labelColor=0F172A)](https://antikor-kahta-taziye.vercel.app/)
+
+<br/>
+
+[![Hakkımda](https://img.shields.io/badge/Profil-%230F172A?style=flat-square)](#-kimim-ben)
+[![Analitik](https://img.shields.io/badge/Push_&_Aylık_Veriler-%2306B6D4?style=flat-square)](#-github-push--aylık-aktivite-paneli)
+[![Teknoloji](https://img.shields.io/badge/Teknoloji_Yığını-%236366F1?style=flat-square)](#-teknoloji-yığınım)
+[![Projeler](https://img.shields.io/badge/Tüm_Projelerim-%238B5CF6?style=flat-square)](#-geliştirdiğim-projeler)
 
 </div>
 
 ---
 
-## Hakkımda
+## ⚡ Kimim Ben?
 
-Ben **Muhammed Yasin Korkut** (`2004`, Adıyaman / Kâhta). Yazılım geliştirme, sistem mimarisi, yapay zekâ otomasyonları ve dijital medya alanlarında uçtan uca ürünler üreten bir yazılım mühendisi ve girişimciyim.
+<table>
+<tr>
+<td width="52%" valign="top">
 
-- 🏢 **Kurucu & Yönetim Kurulu Başkanı:** **Korkut Teknoloji, Yazılım ve Medya A.Ş.** (`2023 – Halen`) bünyesinde mobil, web, masaüstü, yapay zekâ ve dijital medya platformlarına liderlik ediyorum.
-- 🎓 **Eğitim:** **42 École Kocaeli** kampüsünde akran öğrenimi (*peer-to-peer*) modeliyle ileri seviye **C/C++**, sistem programlama ve yazılım mimarisi eğitimi alıyorum (*Adıyaman MTAL Bilişim Teknolojileri* mezunu).
-- 📱 **Odak Alanlarım:** Native Android (`Java` / `Kotlin` / `Jetpack Compose`), Çok Kanallı Yapay Zekâ Sistemleri (`Python` / `FastAPI` / `RAG`), Modern Web & Bulut (`Next.js` / `TypeScript` / `Firebase`), Windows Masaüstü & Donanım Köprüleri (`C#` / `WPF`) ve Geliştirici Araçları (`JetBrains` / `Chrome` eklentileri).
-- 🔐 **Siber Güvenlik & Havacılık:** **Sızma Testleri (Pentesting)**, **USOM / SOME** süreçleri ve siber farkındalık seminerleri üzerine çalışmalar yürütüyor; ayrıca **SHGM İHA-1 Ticari Pilot Lisansı** ile insansız hava aracı operasyonlarıyla ilgileniyorum.
+### 👨‍💻 Kurucu & Yazılım Mühendisi
+**Muhammed Yasin Korkut** (`2004`, Adıyaman / Kâhta) — fikirden canlı ürüne kadar **mobil, yapay zekâ, bulut, masaüstü ve medya** sistemleri geliştiren yazılım mühendisi ve girişimci.
+
+- 🏢 **Kurucu & YKB:** **Korkut Teknoloji, Yazılım ve Medya A.Ş.** (`2023 – Halen`)
+- 📱 **Mobil & Mimari:** Native Android (`Java` / `Kotlin` / `Jetpack Compose`), sıfır-bilgili şifreli uygulamalar (`SQLCipher`, `Google Tink`)
+- 🤖 **Yapay Zekâ & Medya:** Çok kanallı RAG/ses asistanları (`Novra AI`), otonom haber botları ve dijital yayın ağları (`UGH Medya`)
+- 🛠️ **Araç & Sistem:** `C#` / `WPF` masaüstü kabukları, USB-C ekran köprüsü (`PixelBridge`), Web Cloud IDE ve Android Studio eklentileri
+
+</td>
+<td width="48%" valign="top">
+
+### 🎓 Eğitim, Lisans & Uzmanlık
+
+| Alan | Detay |
+| :--- | :--- |
+| **🏫 42 École Kocaeli** | Yazılım Mühendisliği *(2023 – Devam)* — C/C++, sistem programlama & mimari |
+| **🏫 Adıyaman MTAL** | Bilişim Teknolojileri *(2018 – 2022)* — Yazılım & veritabanı |
+| **🚁 Havacılık** | **SHGM İHA-1 Ticari Pilot Lisansı** |
+| **🧠 Yapay Zekâ** | Derin Öğrenme & Yapay Sinir Ağları (TensorFlow / ANN) |
+| **🔐 Siber Güvenlik** | Pentesting, Ağ Güvenliği, **USOM / SOME** farkındalık seminerleri |
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Teknoloji Yığınım
+## 📊 GitHub Push & Aylık Aktivite Paneli
 
-<details open>
-<summary><b>Diller, Çatılar, Veritabanları ve Araçlar</b></summary>
+<div align="center">
+  <img src="./assets/github-dashboard.svg" alt="Yasin0234 GitHub Push ve Aylık İstatistik Paneli" width="100%" />
+</div>
 
-| Alan | Teknolojiler |
-| :--- | :--- |
-| **Programlama Dilleri** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![C/C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) |
-| **Mobil Geliştirme** | Android SDK, Jetpack Compose, Material 3, Flutter, Room DB, SQLCipher, Google Tink (AEAD / HPKE), Media3 ExoPlayer, CameraX, MLKit, Retrofit, Coroutines |
-| **Web & Backend** | Next.js (15/16), React (19), Tailwind CSS, FastAPI, Node.js, HTML5 Canvas, Monaco Editor, Yjs |
-| **Masaüstü & Eklentiler** | C# WPF (.NET 8 / .NET Framework), WinForms, Win32 Interop, CustomTkinter, IntelliJ Platform SDK (JetBrains), Chrome Extensions (Manifest V3) |
-| **Bulut, Veri & DevOps** | Firebase (Auth, Firestore, Storage, Hosting, Cloud Functions v2), PostgreSQL (`pgvector`), MSSQL, MySQL, Azure Cloud, Redis, Docker, GitHub Actions, Vercel, Cloudflare Tunnel |
-| **Yapay Zekâ & Otomasyon** | Google Gemini AI, OpenAI, TensorFlow (ANN), RAG, Playwright, BeautifulSoup4, Feedparser |
+<details>
+<summary><b>📅 Aylık Push &amp; Katkı Verilerini Tablo Olarak Gör (Tüm Zamanlar &amp; 2026)</b></summary>
+
+<br/>
+
+<!-- STATS:START -->
+> **Tüm Zamanlar Toplam Katkı / Push:** `1,054` (Yıllar: `2022 (1) • 2026 (1,053)`) • **En Uzun Seri:** `21 gün` • **Güncel Seri:** `4 gün` • **Son Güncelleme:** `14 Ara 2026`
+
+| Ay | Push / Katkı | Durum |
+| :--- | :---: | :---: |
+| **Ağu 2026** | `40` | 🟢 Aktif |
+| **Eyl 2026** | `106` | 🟢 Aktif |
+| **Eki 2026** | `313` | 🟢 Aktif |
+| **Kas 2026** | `436` | 🔥 Zirve Ay |
+| **Ara 2026** | `158` | 🟢 Aktif |
+<!-- STATS:END -->
 
 </details>
 
 ---
 
-## Geliştirdiğim Projeler
+## 🧰 Teknoloji Yığınım
 
-### 1. 🤖 Yapay Zekâ, Otomasyon & Medya Ekosistemi
+<div align="center">
 
-| Proje | Teknoloji | Açıklama |
-| :--- | :--- | :--- |
-| **Novra AI — Çok Kanallı Asistan Platformu** | `Python` `FastAPI` `Next.js` `pgvector` `Redis` | WhatsApp, Instagram DM, Web Chat Widget ve Sesli Santral (SIP/WebRTC) kanallarını tek merkezde birleştiren; RAG bilgi tabanı, araç çağrıları ve insana devir (*Human Handoff*) destekli kurumsal AI platformu. |
-| **Novra Web, Mobil & Agent Stüdyo** | `Next.js` `Kotlin` `Firebase` `Gemini AI` `HTML5 Canvas` | AES-256-GCM şifreli Meta Graph API / Instagram bağlantısı, 5 katmanlı otonom görsel/video montaj stüdyosu (`NovraAutoPilot`), QR giriş ve saha haber yönetim ekosistemi. |
-| [**Novra Saha Haber Botu**](https://github.com/novraaii179-tech/novra-saha) | `Python` `BeautifulSoup4` `Firebase` `GitHub Actions` | Türkiye genelindeki 81 ilin valilik, belediye, emniyet ve kamu kurumları ile Google News RSS akışlarını tarayıp il/ilçe bazlı sınıflandıran otonom haber botu. |
-| [**Novra X (Twitter) Haber Botu**](https://github.com/novraaii179-tech/novraai-twitter-haber-cekme-botu) | `Python` `Playwright` `Firebase` `GitHub Actions` | X listelerini periyodik tarayarak yüksek etkileşimli ve medyalı haber akışlarını Firestore'a aktaran headless tarayıcı botu. |
-| **Nini AI** | `Python` `GitHub Actions` | Belirlenen X (Twitter) listelerindeki gönderileri saatlik otonom analiz edip etkileşime giren akıllı otomasyon botu. |
-| [**UGH Medya**](https://github.com/Yasin0234/ughmedya) | `Java` `Android` | UGH Haber, UGH Spor ve UGH Belgesel başta olmak üzere dijital medya yayın ağı ve mobil uygulama altyapısı. |
-| [**Doğru Havadis**](https://github.com/Yasin0234/DogruHavadisAdmin) & **Kâhta Güncel Haber** | `Kotlin` `React` `TypeScript` `Firebase` | Bölgesel ve ulusal dijital habercilik için web portalları, mobil okuyucu uygulamaları ve yönetim panelleri. |
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![C++](https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
 
----
+![Android](https://img.shields.io/badge/Android_SDK-3DDC84?style=flat-square&logo=android&logoColor=black)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
-### 2. 🏙️ Akıllı Şehir & Sivil Teknoloji Ekosistemi (Antikor & Güncel Cepte)
-
-| Proje | Teknoloji | Açıklama |
-| :--- | :--- | :--- |
-| **Antikor Akıllı Şehir Mikroservisleri (Ankara & Adıyaman)** | `TypeScript` `JavaScript` `Python` `Next.js` | Nöbetçi Eczane, Hava Kalitesi, Kesinti Takibi, Meteoroloji Uyarı (`antikor-meteouyari`), Deprem & Toplanma Alanları, Sağlık, Okul, Cami, Kültür/Tarih, Yeme-İçme, AVM ve Otobüs API'lerinden oluşan **17+ modüllü** şehir bilgi ağı. |
-| [**Antikor 8.0 — Kâhta & Adıyaman Taziye Sistemi**](https://github.com/Yasin0234/kahta-taziye) | `TypeScript` `Vercel` | İl ve ilçe geneli taziye kayıt ve duyuru otomasyonu ([Canlı Portal](https://antikor-kahta-taziye.vercel.app/)). |
-| **Ankara Cepte** | `Kotlin` `Jetpack Compose` `Material 3` | Başkent Ankara için keşfet, şehir rehberi, duyurular ve sosyal akış sunan modern Android uygulaması ve admin sistemi. |
-| **Adıyaman & İlçeleri "Güncel Cepte" Serisi** | `Java` `Kotlin` `TypeScript` `Firebase` | **Adıyaman, Kâhta, Besni, Gölbaşı, Sincik, Çelikhan, Gerger, Samsat ve Tut** için yerel şehir rehberi mobil uygulamaları ve web/mobil yönetim panelleri. |
-| [**Eğitim-Bir-Sen Kâhta Seçim Sistemi**](https://github.com/Yasin0234/egitim-bir-sen-kahta) | `HTML` `JavaScript` `Node.js` | Delege seçimlerinde telefon numarası veya isim ile sandık, seçim merkezi ve delege listesi sorgulama web uygulaması. |
-
----
-
-### 3. 📱 Özgün Mobil Uygulamalar (Android)
-
-| Proje | Teknoloji | Açıklama |
-| :--- | :--- | :--- |
-| [**Hilalim Ezan Vakti**](https://github.com/Yasin0234/Hilalim) | `Java` `Android SDK` | Dahili ezan okuma, vakit bazlı bildirim yönetimi, Arapça/okunuşlu zikirmatik, dini günler takvimi, aylık namaz vakitleri ve Kıble pusulası sunan modern ibadet asistanı. |
-| **Lina — Döngü & Rahatlama Asistanı** | `Java 17` `MVVM` `SQLCipher` `Google Tink` `Media3` | Primer dismenore (regl ağrısı) odaklı Dark-First tasarım; `AndroidKeystore` + `HPKE X25519 / AES-256-GCM` sıfır-bilgili şifreli partner iletişimi, `BiometricPrompt` kilidi, çevrimdışı ses terapisi ve yerel PDF muayene özeti üreten KVKK uyumlu sağlık asistanı. |
+</div>
 
 ---
 
-### 4. 🛠️ Geliştirici Araçları, Cloud IDE & Tarayıcı Eklentileri
+## 🚀 Geliştirdiğim Projeler
 
-| Proje | Teknoloji | Açıklama |
-| :--- | :--- | :--- |
-| **Korkut Yazılım Platformu & Korkut Cloud IDE** | `Next.js 16` `React 19` `Monaco` `Yjs` `Cloudflare Tunnel` | `korkutsoftware.com` kurumsal platformunun yanı sıra WebContainer, çoklu imleç (Figma tarzı), Compose/XML önizleme, WebSocket tabanlı uzak emülatör yayını ve GitHub Actions APK derleme destekli hibrit bulut IDE. |
-| **KorkutMD (Android Studio / JetBrains Eklentisi)** | `Kotlin` `IntelliJ Platform SDK` | IDE sağ panelinde sabitlenebilir Markdown okuyucu, etkileşimli **Mermaid** diyagram motoru (SVG dışa aktarım) ve diyagram düğümünden doğrudan ilgili kod satırına atlayan navigasyon eklentisi. |
-| **Gemini & ChatGPT Web Assistant (Android Studio)** | `Kotlin` `JCEF` `IntelliJ SDK` | Android Studio sağ panelinde Gemini ve ChatGPT'yi gömülü sunan; seçili kodu, çoklu dosya bağlamını ve Gradle/Logcat hatalarını klavye kısayoluyla AI'a aktaran eklentiler. |
-| **Korkut Spotify Player (Android Studio)** | `Kotlin` `IntelliJ SDK` | Kod yazarken IDE'den çıkmadan üst araç çubuğu ve kısayollarla Spotify oynatma kontrolü sağlayan eklenti. |
-| **Korkut Academy (Hogwarts Java Akademisi)** | `JavaScript` `Next.js` `HTML/CSS` | XP barı, bina seçimi, seviye sistemi ve boss sınavlarıyla oyunlaştırılmış Java & Android Studio eğitim platformu. |
-| [**X Video İndirici Pro**](https://github.com/Yasin0234/X-Video-Indirici-Pro) | `JavaScript` `Chrome Manifest V3` | X (Twitter) videolarını doğrudan CDN üzerinden tekil veya önizlemeli toplu havuzla en yüksek kalitede indiren koyu cam efektli tarayıcı eklentisi. |
-| [**Korkut Medya — AI Hashtag Oluşturucu**](https://github.com/Yasin0234/Hastag-Olusturucu) | `JavaScript` `Gemini AI` `Manifest V3` | Google Gemini (1.5 / 2.0 Flash) ve çevrimdışı Türkçe NLP yedekli, Instagram keşfet algoritması ve 5-etiket standardı odaklı Chrome/Edge eklentisi. |
+### 🤖 Yapay Zekâ, Otomasyon & Dijital Medya
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🧠 Novra AI — Çok Kanallı Asistan Platformu
+![Python](https://img.shields.io/badge/FastAPI-009688?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square) ![RAG](https://img.shields.io/badge/pgvector_RAG-4169E1?style=flat-square) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square)
+
+WhatsApp, Instagram DM, Web Chat Widget ve Sesli Santral (`SIP/WebRTC`) kanallarını tek merkezde birleştiren; bilgi tabanı (RAG), araç çağrıları ve insana devir (*Human Handoff*) destekli kurumsal AI platformu.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🎨 Novra Web, Mobil & Agent Stüdyo
+![Kotlin](https://img.shields.io/badge/Android_Kotlin-7F52FF?style=flat-square) ![Firebase](https://img.shields.io/badge/Cloud_Functions-FFCA28?style=flat-square&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square)
+
+AES-256-GCM şifreli Meta Graph API bağlantısı, 5 katmanlı HTML5 Canvas & Media3 video montaj motoru, `NovraAutoPilot` otonom içerik üretimi ve Web QR oturum senkronizasyonu.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛰️ Novra Saha & X Haber Botları + Nini AI
+![Python](https://img.shields.io/badge/Python_3.11-3776AB?style=flat-square) ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square) ![Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square)
+
+81 ilin valilik/belediye/kurum akışlarını ve X listelerini otonom tarayıp Firestore'a aktaran veri toplama & saatlik etkileşim botları.
+
+🔗 [`novra-saha`](https://github.com/novraaii179-tech/novra-saha) · [`novraai-twitter-haber-cekme-botu`](https://github.com/novraaii179-tech/novraai-twitter-haber-cekme-botu)
+
+</td>
+<td width="50%" valign="top">
+
+#### 📰 UGH Medya, Doğru Havadis & Kâhta Güncel Haber
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square) ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logoColor=black)
+
+UGH Haber / Spor / Belgesel yayın altyapısı, **Doğru Havadis** ve **Kâhta Güncel Haber** web portalları ile Android yönetim uygulamaları.
+
+🔗 [`ughmedya`](https://github.com/Yasin0234/ughmedya) · [`DogruHavadisAdmin`](https://github.com/Yasin0234/DogruHavadisAdmin)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 5. 🖥️ Masaüstü, Sistem Araçları & Donanım Köprüsü
+### 🏙️ Akıllı Şehir & Sivil Teknoloji Ekosistemi
 
-| Proje | Teknoloji | Açıklama |
-| :--- | :--- | :--- |
-| **PixelBridge** | `C#` `Android` `H.264` `USB-C` | Android 8.0+ tabletleri USB Type-C üzerinden Windows bilgisayara 60 FPS düşük gecikmeli H.264 video akışı ve dokunmatik desteğiyle genişletilmiş ekran olarak bağlayan yazılım. |
-| **MacDesktopShell** | `C#` `.NET 8 WPF` `Win32 Interop` | Çoklu monitör desteğiyle Windows görev çubuğunu yönetip üst menü çubuğu, Dock ve Launchpad deneyimi sunan özel masaüstü kabuğu. |
-| **Çiko — Masaüstü Kedisi** | `C#` `WPF` `.NET Framework` | Açık pencere ve sekmelerin üstünde gezen, mama kabı, sevme/mırlama ve metin yaramazlığı animasyonlarına sahip tek dosyalık (`.exe`) pixel-art masaüstü arkadaşı. |
-| **Sistem Temizleyici & Disk Analizörü** | `Python` `CustomTkinter` `SHA-256` | Çoklu tarayıcı/IDE (`pip`, `uv`, `npm`, `Gradle`) önbellek temizliği, TreeSize tarzı klasör boyut analizi, eski `node_modules`/`.venv` temizliği, tekrarlayan dosya bulucu ve Startup yöneticisi. |
-| **Kamu & ERP Masaüstü Otomasyonları** | `C#` `.NET WinForms` `MSSQL` | **M.K. Depo** (yapı market stok/satış otomasyonu), **Evrak KYS v1.0**, **İşkur TYP v1.0** ve **Kâhta MEM Taşıma** kurumsal takip yazılımları. |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🛡️ Antikor Akıllı Şehir Ağı (17+ Mikroservis)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square) ![CivicTech](https://img.shields.io/badge/Ankara_%26_Adıyaman-06B6D4?style=flat-square)
+
+Ankara (`06`) ve Adıyaman için Nöbetçi Eczane, Hava Kalitesi, Kesinti, Meteoroloji Uyarı (`antikor-meteouyari`), Deprem & Toplanma Alanları, Sağlık, Okul, Cami, Kültür/Tarih, Yemek, AVM ve Toplu Taşıma servisleri.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🕊️ Antikor 8.0 — Kâhta & Adıyaman Taziye Portalı
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square) ![Vercel](https://img.shields.io/badge/Canlı_Sistem-10B981?style=flat-square)
+
+Adıyaman ve ilçeleri için taziye kayıt, duyuru ve konum paylaşım otomasyon portalı + API.
+
+🔗 [`kahta-taziye`](https://github.com/Yasin0234/kahta-taziye) · [Canlı Portal](https://antikor-kahta-taziye.vercel.app/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 📍 Ankara Cepte & Adıyaman "Güncel Cepte" Serisi
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square)
+
+**Ankara Cepte** (Material 3 + Compose) ile **Adıyaman, Kâhta, Besni, Gölbaşı, Sincik, Çelikhan, Gerger, Samsat ve Tut** ilçeleri için 9+ yerel şehir rehberi Android uygulaması ve yönetim paneli.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🗳️ Eğitim-Bir-Sen Kâhta Seçim Bilgi Sistemi
+![HTML5](https://img.shields.io/badge/HTML5_%26_JS-E34F26?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square)
+
+Delege seçimlerinde telefon numarası veya ad-soyad ile sandık, seçim merkezi ve delege listesi sorgulama sistemi.
+
+🔗 [`egitim-bir-sen-kahta`](https://github.com/Yasin0234/egitim-bir-sen-kahta)
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 6. 🌐 Ticari & E-Ticaret Çözümleri
+### 📱 Özgün Mobil Uygulamalar (Android)
 
-| Proje | Teknoloji | Açıklama |
-| :--- | :--- | :--- |
-| [**M.T. Döner — QR Menü & Yönetim Sistemi**](https://github.com/Yasin0234/mt-doner) | `Next.js 16` `TypeScript` `Tailwind CSS` | Berlin usulü döner restoranı için sos/malzeme özelleştirmeli masa QR menüsü, WhatsApp sipariş fişi ve SHA-256 HMAC güvenlikli admin & QR kod stüdyosu. |
-| **DrNar & Agrosem Tarım** | `E-Ticaret` `Dijital Pazarlama` | Yöresel tarım ürünleri alanında uçtan uca marka yönetimi, pazarlama ve e-ticaret operasyonları (`2023 – 2026`). |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🌙 Hilalim Ezan Vakti
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square) ![Google Play](https://img.shields.io/badge/Android_App-3DDC84?style=flat-square&logoColor=black)
+
+Dahili ezan okuma, vakit bazlı bildirim yönetimi, Arapça/okunuşlu zikirmatik, dini günler takvimi, aylık namaz vakitleri, namaz rehberi ve Kıble pusulası.
+
+🔗 [`Yasin0234/Hilalim`](https://github.com/Yasin0234/Hilalim)
+
+</td>
+<td width="50%" valign="top">
+
+#### 💜 Lina — Döngü & Rahatlama Asistanı
+![Java 17](https://img.shields.io/badge/Java_17_MVVM-ED8B00?style=flat-square) ![Security](https://img.shields.io/badge/SQLCipher_%2B_Tink_HPKE-EF4444?style=flat-square)
+
+Dark-First arayüz; `AndroidKeystore` + `X25519 / AES-256-GCM` uçtan uca şifreli sıfır-bilgili partner relay, `BiometricPrompt`, `Media3` ses terapisi ve yerel PDF muayene özeti.
+
+</td>
+</tr>
+</table>
 
 ---
 
-## Eğitim ve Yetkinlikler
+### 🛠️ Geliştirici Araçları, Cloud IDE & Eklentiler
 
-- **42 École Kocaeli** — Yazılım Mühendisliği *(2023 – Devam Ediyor)*
-- **Adıyaman MTAL** — Bilişim Teknolojileri Alanı *(2018 – 2022)*
-- **SHGM İHA-1 Ticari Pilot Lisansı** — Sivil Havacılık Genel Müdürlüğü
-- **Derin Öğrenme & Yapay Sinir Ağları (ANN)** — TensorFlow & Python
-- **Siber Güvenlik & Penetrasyon Testleri** — Ağ Güvenliği, USOM / SOME Süreçleri
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### ☁️ Korkut Platform & Korkut Cloud IDE
+![Next.js 16](https://img.shields.io/badge/Next.js_16-000000?style=flat-square) ![Monaco](https://img.shields.io/badge/Monaco_%2B_Yjs-3178C6?style=flat-square) ![Tunnel](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?style=flat-square)
+
+`korkutsoftware.com` platformu; tarayıcı tabanlı çoklu imleçli Monaco IDE, WebContainer, uzak emülatör akışı (`cloud-runner`) ve GitHub Actions APK derleme mimarisi.
+
+</td>
+<td width="50%" valign="top">
+
+#### 📐 KorkutMD (JetBrains / Android Studio)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square) ![Mermaid](https://img.shields.io/badge/Mermaid_Engine-FF3670?style=flat-square)
+
+IDE sağ panelinde sabitlenebilir Markdown okuyucu, etkileşimli Mermaid diyagram çizici (SVG dışa aktarım) ve düğümden doğrudan kod satırına atlayan navigasyon eklentisi.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🤖 Gemini, ChatGPT & Spotify Studio Eklentileri
+![IntelliJ SDK](https://img.shields.io/badge/IntelliJ_SDK-000000?style=flat-square) ![JCEF](https://img.shields.io/badge/JCEF-6366F1?style=flat-square)
+
+Android Studio içinde gömülü **Gemini** / **ChatGPT** (seçili kod, dosya bağlamı ve Gradle/Logcat hata ayıklama kısayolları) ile üst araç çubuğundan **Spotify** kontrolü.
+
+</td>
+<td width="50%" valign="top">
+
+#### ⚡ Korkut Academy & Chrome Eklentileri
+![Manifest V3](https://img.shields.io/badge/Chrome_MV3-4285F4?style=flat-square) ![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=flat-square)
+
+Oyunlaştırılmış **Hogwarts Java Akademisi**, X videolarını tekil/toplu indiren **X Video İndirici Pro** ve Gemini destekli **AI Hashtag Oluşturucu**.
+
+🔗 [`X-Video-Indirici-Pro`](https://github.com/Yasin0234/X-Video-Indirici-Pro) · [`Hastag-Olusturucu`](https://github.com/Yasin0234/Hastag-Olusturucu)
+
+</td>
+</tr>
+</table>
+
+---
+
+### 🖥️ Masaüstü, Sistem & Ticari Çözümler
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🖥️ PixelBridge & MacDesktopShell & Çiko
+![C#](https://img.shields.io/badge/C%23_.NET_8-239120?style=flat-square) ![WPF](https://img.shields.io/badge/WPF_%2B_Win32-512BD4?style=flat-square) ![H.264](https://img.shields.io/badge/60_FPS_USB--C-06B6D4?style=flat-square)
+
+- **PixelBridge:** Android tableti USB-C üzerinden Windows'a 60 FPS H.264 dokunmatik genişletilmiş ekran olarak bağlar.
+- **MacDesktopShell:** Çoklu monitör destekli macOS tarzı Windows üst bar, Dock & Launchpad kabuğu.
+- **Çiko:** Açık pencerelerde yürüyen tek dosyalık (`.exe`) WPF pixel-art masaüstü kedisi.
+
+</td>
+<td width="50%" valign="top">
+
+#### 🧹 Sistem Analizörü, ERP & M.T. Döner
+![Python](https://img.shields.io/badge/CustomTkinter-3776AB?style=flat-square) ![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square)
+
+- **Sistem Temizleyici & Disk Analizörü:** Tarayıcı/IDE önbellekleri, TreeSize klasör analizi, `SHA-256` duplicate bulucu.
+- **Kamu & ERP:** M.K. Depo, Evrak KYS v1.0, İşkur TYP v1.0, Kâhta MEM Taşıma; DrNar & Agrosem e-ticaret.
+- [**M.T. Döner QR Menü**](https://github.com/Yasin0234/mt-doner): SHA-256 HMAC korumalı admin ve WhatsApp siparişli dijital restoran sistemi.
+
+</td>
+</tr>
+</table>
 
 ---
 
 <div align="center">
-
-*Yerelden küresele, fikirden çalışan ürüne.*  
-© **Muhammed Yasin Korkut** — [korkutsoftware.com](https://korkutsoftware.com/)
-
+  <img src="./assets/footer-wave.svg" alt="Muhammed Yasin Korkut Footer" width="100%" />
 </div>
