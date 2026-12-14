@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 355" width="900" height="355" role="img" aria-label="Muhammed Yasin Korkut Kimim Ben Bento UI">
+  <defs>
+    <linearGradient id="abBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0E1729"/>
+    </linearGradient>
+    <linearGradient id="abCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#111C33" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0B1222" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="abLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <linearGradient id="abBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.6"/>
+    </linearGradient>
+    <style>
+      .tHead { font: 800 17px 'Segoe UI', system-ui, sans-serif; fill: #F8FAFC; }
+      .tSub { font: 600 12px 'Segoe UI', system-ui, sans-serif; fill: #38BDF8; }
+      .tBody { font: 500 12px 'Segoe UI', system-ui, sans-serif; fill: #CBD5E1; }
+      .tMuted { font: 600 11px 'Segoe UI', system-ui, sans-serif; fill: #94A3B8; }
+      .tChip { font: 700 11px 'Segoe UI', system-ui, sans-serif; fill: #E2E8F0; }
+      .tYear { font: 800 12px 'Consolas', monospace; fill: #38BDF8; }
+      .tMile { font: 600 11px 'Segoe UI', system-ui, sans-serif; fill: #E2E8F0; }
+      .tMileSub { font: 500 10.5px 'Segoe UI', system-ui, sans-serif; fill: #94A3B8; }
+      .dotPulse { animation: pulse 2.2s ease-in-out infinite; }
+      .flowBeam { stroke-dasharray: 8 6; animation: dashMove 18s linear infinite; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.4; }
+      }
+      @keyframes dashMove {
+        from { stroke-dashoffset: 140; }
+        to { stroke-dashoffset: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="347" rx="22" fill="url(#abBg)" stroke="url(#abBorder)" stroke-width="1.5"/>
+
+  <!-- Left Bento Card: Identity & Impact -->
+  <rect x="24" y="22" width="430" height="202" rx="16" fill="url(#abCard)" stroke="#06B6D4" stroke-opacity="0.4"/>
+  <circle class="dotPulse" cx="46" cy="46" r="5" fill="#10B981"/>
+  <text x="60" y="50" class="tHead">Muhammed Yasin Korkut</text>
+  <text x="44" y="72" class="tSub">Kurucu &amp; YKB • Korkut Teknoloji, Yazılım ve Medya A.Ş.</text>
+
+  <text x="44" y="98" class="tBody">29 Şubat 2004, Kâhta / Adıyaman doğumlu. Yerelden küresele</text>
+  <text x="44" y="116" class="tBody">vizyonuyla mobil, yapay zekâ, bulut, masaüstü ve dijital medya</text>
+  <text x="44" y="134" class="tBody">alanlarında uçtan uca ölçeklenebilir ürünler geliştiriyor.</text>
+
+  <!-- Impact Highlight Pills -->
+  <g transform="translate(42, 154)">
+    <rect x="0" y="0" width="132" height="50" rx="10" fill="#07101F" stroke="#06B6D4" stroke-opacity="0.45"/>
+    <text x="12" y="21" font-family="Segoe UI, sans-serif" font-weight="800" font-size="14" fill="#38BDF8">16.485+</text>
+    <text x="12" y="38" class="tMuted">Kullanıcı Etkisi</text>
+
+    <rect x="142" y="0" width="132" height="50" rx="10" fill="#07101F" stroke="#8B5CF6" stroke-opacity="0.45"/>
+    <text x="154" y="21" font-family="Segoe UI, sans-serif" font-weight="800" font-size="13.5" fill="#C4B5FD">UGH Medya</text>
+    <text x="154" y="38" class="tMuted">İmtiyaz Sahibi</text>
+
+    <rect x="284" y="0" width="110" height="50" rx="10" fill="#07101F" stroke="#10B981" stroke-opacity="0.45"/>
+    <text x="296" y="21" font-family="Segoe UI, sans-serif" font-weight="800" font-size="13.5" fill="#34D399">Kamu &amp; ERP</text>
+    <text x="296" y="38" class="tMuted">MEM • M.K. Depo</text>
+  </g>
+
+  <!-- Right Bento Card: Education, Licenses & Security -->
+  <rect x="470" y="22" width="406" height="202" rx="16" fill="url(#abCard)" stroke="#8B5CF6" stroke-opacity="0.4"/>
+  <text x="490" y="50" class="tHead">Eğitim, Lisans &amp; Uzmanlıklar</text>
+
+  <g transform="translate(490, 66)">
+    <rect x="0" y="0" width="366" height="28" rx="8" fill="#091326" stroke="#1E293B"/>
+    <circle cx="15" cy="14" r="4" fill="#38BDF8"/>
+    <text x="28" y="18" class="tChip">42 École Kocaeli • Yazılım Mühendisliği (2023 – Halen)</text>
+
+    <rect x="0" y="35" width="366" height="28" rx="8" fill="#091326" stroke="#1E293B"/>
+    <circle cx="15" cy="49" r="4" fill="#10B981"/>
+    <text x="28" y="53" class="tChip">SHGM İHA-1 Ticari Pilot Lisansı • Sivil Havacılık</text>
+
+    <rect x="0" y="70" width="366" height="28" rx="8" fill="#091326" stroke="#1E293B"/>
+    <circle cx="15" cy="84" r="4" fill="#EC4899"/>
+    <text x="28" y="88" class="tChip">Sızma Testleri (Pentesting) &amp; USOM/SOME Seminerleri</text>
+
+    <rect x="0" y="105" width="366" height="28" rx="8" fill="#091326" stroke="#1E293B"/>
+    <circle cx="15" cy="119" r="4" fill="#F59E0B"/>
+    <text x="28" y="123" class="tChip">Derin Öğrenme (ANN) • SQL (MSSQL/PostgreSQL) • Android</text>
+  </g>
+
+  <!-- Bottom Bento Card: Career Timeline -->
+  <rect x="24" y="238" width="852" height="96" rx="16" fill="url(#abCard)" stroke="#1E293B"/>
+  <text x="44" y="262" class="tMuted">KARİYER &amp; GELİŞİM YOLCULUĞU</text>
+
+  <!-- Timeline Connector -->
+  <line x1="95" y1="286" x2="775" y2="286" stroke="#1E293B" stroke-width="2.5"/>
+  <line class="flowBeam" x1="95" y1="286" x2="775" y2="286" stroke="url(#abLine)" stroke-width="2.5"/>
+
+  <!-- Node 1 -->
+  <circle cx="95" cy="286" r="6" fill="#06B6D4" stroke="#070B14" stroke-width="2"/>
+  <text x="95" y="275" text-anchor="middle" class="tYear">2018-22</text>
+  <text x="95" y="308" text-anchor="middle" class="tMile">Adıyaman MTAL</text>
+  <text x="95" y="322" text-anchor="middle" class="tMileSub">Bilişim Teknolojileri</text>
+
+  <!-- Node 2 -->
+  <circle cx="310" cy="286" r="6" fill="#6366F1" stroke="#070B14" stroke-width="2"/>
+  <text x="310" y="275" text-anchor="middle" class="tYear">2023</text>
+  <text x="310" y="308" text-anchor="middle" class="tMile">Korkut A.Ş. &amp; 42</text>
+  <text x="310" y="322" text-anchor="middle" class="tMileSub">Kuruluş • Kahta Cepte</text>
+
+  <!-- Node 3 -->
+  <circle cx="545" cy="286" r="6" fill="#EC4899" stroke="#070B14" stroke-width="2"/>
+  <text x="545" y="275" text-anchor="middle" class="tYear">2023-26</text>
+  <text x="545" y="308" text-anchor="middle" class="tMile">UGH Medya &amp; E-Ticaret</text>
+  <text x="545" y="322" text-anchor="middle" class="tMileSub">DrNar • Agrosem • M.K. Depo</text>
+
+  <!-- Node 4 -->
+  <circle class="dotPulse" cx="775" cy="286" r="7" fill="#10B981" stroke="#070B14" stroke-width="2"/>
+  <text x="775" y="275" text-anchor="middle" class="tYear" fill="#34D399">2026</text>
+  <text x="775" y="308" text-anchor="middle" class="tMile">Novra AI • Antikor • IDE</text>
+  <text x="775" y="322" text-anchor="middle" class="tMileSub">Hilalim • Lina • PixelBridge</text>
+</svg>

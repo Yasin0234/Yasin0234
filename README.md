@@ -24,34 +24,41 @@
 
 ## ⚡ Kimim Ben?
 
+<div align="center">
+  <img src="./assets/about-profile.svg" alt="Muhammed Yasin Korkut — Kimim Ben ve Kariyer Yolculuğu" width="100%" />
+</div>
+
+<details>
+<summary><b>📖 Detaylı Biyografi &amp; Kariyer Özeti (Açmak için tıklayın)</b></summary>
+
+<br/>
+
 <table>
 <tr>
 <td width="52%" valign="top">
 
-### 👨‍💻 Kurucu & Yazılım Mühendisi
-**Muhammed Yasin Korkut** (`2004`, Adıyaman / Kâhta) — fikirden canlı ürüne kadar **mobil, yapay zekâ, bulut, masaüstü ve medya** sistemleri geliştiren yazılım mühendisi ve girişimci.
+### 👨‍💻 Hikayem &amp; Vizyonum
+`29 Şubat 2004` tarihinde Adıyaman'ın Kâhta ilçesinde doğdum. Adıyaman Mesleki ve Teknik Anadolu Lisesi Bilişim Teknolojileri alanından mezun olduktan sonra yazılım mühendisliği eğitimimi akran öğrenimine (*peer-to-peer*) dayalı **42 École Kocaeli** kampüsünde ileri seviye `C/C++` ve sistem mimarisi odağında sürdürüyorum.
 
-- 🏢 **Kurucu & YKB:** **Korkut Teknoloji, Yazılım ve Medya A.Ş.** (`2023 – Halen`)
-- 📱 **Mobil & Mimari:** Native Android (`Java` / `Kotlin` / `Jetpack Compose`), sıfır-bilgili şifreli uygulamalar (`SQLCipher`, `Google Tink`)
-- 🤖 **Yapay Zekâ & Medya:** Çok kanallı RAG/ses asistanları (`Novra AI`), otonom haber botları ve dijital yayın ağları (`UGH Medya`)
-- 🛠️ **Araç & Sistem:** `C#` / `WPF` masaüstü kabukları, USB-C ekran köprüsü (`PixelBridge`), Web Cloud IDE ve Android Studio eklentileri
+- 🏢 **Kurumsal Liderlik:** **Korkut Yazılım, Medya, Bilişim Hizmetleri, Sanayi Teknolojileri ve İnşaat A.Ş.** (`2023 – Halen`) Kurucu ve Yönetim Kurulu Başkanı olarak ilk yıldan itibaren *Kâhta Güncel Cepte* dahil 10+ projeyle **16.485+'den fazla kullanıcıya** ulaştık.
+- 📰 **Medya &amp; Yayın:** **UGH Medya** (UGH Haber, UGH Spor, UGH Belgesel) platformlarının imtiyaz sahibi olarak uluslararası haber ajanslarıyla (RT vb.) medya ve yayın partnerlikleri yürütüyorum.
+- 🏛️ **Kamu &amp; Özel Sektör:** **Kâhta İlçe MEM** gibi kamu kurumlarından **M.K. Depo**, **DrNar**, **Agrosem Tarım** ve **M.T. Döner**'e kadar entegre stok takip, personel yönetimi ve e-ticaret sistemleri geliştirdim.
 
 </td>
 <td width="48%" valign="top">
 
-### 🎓 Eğitim, Lisans & Uzmanlık
+### 🏅 Yetkinlikler, Güvenlik &amp; Lisanslar
 
-| Alan | Detay |
-| :--- | :--- |
-| **🏫 42 École Kocaeli** | Yazılım Mühendisliği *(2023 – Devam)* — C/C++, sistem programlama & mimari |
-| **🏫 Adıyaman MTAL** | Bilişim Teknolojileri *(2018 – 2022)* — Yazılım & veritabanı |
-| **🚁 Havacılık** | **SHGM İHA-1 Ticari Pilot Lisansı** |
-| **🧠 Yapay Zekâ** | Derin Öğrenme & Yapay Sinir Ağları (TensorFlow / ANN) |
-| **🔐 Siber Güvenlik** | Pentesting, Ağ Güvenliği, **USOM / SOME** farkındalık seminerleri |
+- 📱 **Mobil &amp; Güvenlik Mimarisi:** `Java`, `Kotlin`, `Jetpack Compose`, `Dart/Flutter`, `Room DB`, `SQLCipher` ve `Google Tink` (AEAD / HPKE) ile uçtan uca şifreli mobil çözümler.
+- 🤖 **Yapay Zekâ &amp; Veri Bilimi:** Yapay Sinir Ağları (**ANN**), Derin Öğrenme (`TensorFlow`), çok kanallı `FastAPI + pgvector RAG` sistemleri ve otonom veri botları.
+- 🔐 **Siber Güvenlik &amp; Seminerler:** Sızma testleri (**Pentesting**), ağ güvenliği, **USOM / SOME** süreçleri ve siber zorbalık konusunda kurumsal farkındalık seminerleri.
+- 🚁 **Sivil Havacılık:** **SHGM İHA-1 Ticari Pilot Lisansı** ile hava hukuku, seyrüsefer ve insansız hava aracı operasyonları.
 
 </td>
 </tr>
 </table>
+
+</details>
 
 ---
 
